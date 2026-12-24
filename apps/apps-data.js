@@ -26,6 +26,19 @@ window.OST_APPS = {
 
   apps: [
     {
+      id: "tankcombat1991", name: "Tank Combat 1991", category: "arcade",
+      tagline: "Retro desert tank shooter", platforms: "iPhone & iPad", icon: "icons/tankcombat1991.png", appStore: "",
+      description: "Command an Abrams tank through ten hand-made desert missions: rescue recon teams, breach minefields, hold bridges and hunt missile launchers. Use walls and dunes for cover.",
+      tips: [
+        ["How do I drive and shoot?", "Touch the left half of the screen and push: a floating stick appears and the tank drives that way. Point the tank at the target. The big button fires the main gun at the sight, the small one fires the machine gun."],
+        ["Where do I go?", "The red arrow points to the nearest objective, and the minimap shows them all."],
+        ["Low on armour or shells?", "Look for REPAIR and AMMO crates. Two are near the start; more are hidden in the ruins of houses."],
+        ["How do I get past a minefield?", "Skull flags mark the edges. Stay in the cleared lanes: every mine you hit costs armour."],
+        ["Why can't I pick a later mission?", "Missions unlock in order. Win a mission to unlock the next one."]
+      ],
+      privacy: { network: false, stores: "Progress, unlocked missions, best score and the sound setting." }
+    },
+    {
       id: "helicombat1967", name: "Heli Combat 1967", category: "arcade",
       tagline: "Retro chopper rescue game", platforms: "iPhone & iPad", icon: "icons/helicombat1967.png", appStore: "",
       description: "Fly a Cobra attack chopper over six hand-made jungle islands, bomb open the huts and winch eight downed pilots to safety on each. Fuel is your clock.",
